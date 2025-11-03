@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arshia Azhdari — Data Scientist & AI</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- LOADER -->
+  <div id="site-loader" class="loader-overlay" aria-hidden="false">
+    <div class="loader" role="status" aria-live="polite">
+      <div class="loader-ring" aria-hidden="true"></div>
+      <p>Loading portfolio...</p>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="nav-inner container">
+      <div class="brand">
+        <img src="assets/logo.png" alt="logo" class="brand-logo" />
+        <div class="brand-text">
+          <h1>Arshia Azhdari</h1>
+          <p class="muted">Data Scientist • ML Engineer • AI Enthusiast</p>
+        </div>
+      </div>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" aria-pressed="false" title="Toggle theme">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h2 class="eyebrow">Hi, I’m</h2>
+          <h1 class="hero-title">Arshia Azhdari</h1>
+          <p class="hero-sub">I build data-driven products and models — from clean data pipelines to deep-learning systems. Portfolio of EDA, ML & DL projects.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#projects">See Projects</a>
+            <a class="btn outline" href="#contact">Hire Me</a>
+          </div>
+          <ul class="skills-inline" aria-hidden="false">
+            <li>Python</li><li>Pandas</li><li>TensorFlow / Keras</li><li>PyTorch</li><li>Deep Learning</li>
+          </ul>
+        </div>
+        <div class="hero-right">
+          <div class="profile-card">
+            <img src="assets/profile.jpg" alt="Arshia Azhdari" class="profile-img" />
+            <div class="profile-meta">
+              <h3>Arshia Azhdari</h3>
+              <p class="muted">Data Scientist & AI Engineer</p>
+              <div class="profile-stats">
+                <div><strong>15</strong><span>Portfolio Projects</span></div>
+                <div><strong>5+</strong><span>Years Experience</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievements compact -->
+          <div class="achievements" aria-hidden="false">
+            <h4>Highlights</h4>
+            <ul>
+              <li>Built production-ready ML pipelines</li>
+              <li>Specialized in time-series & forecasting</li>
+              <li>Deployed models with Streamlit & Flask</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about container">
+      <div class="about-grid">
+        <div>
+          <h2>About Me</h2>
+          <p>I'm Arshia Azhdari — a data scientist focused on transforming raw data into actionable insights and scalable ML products. I specialize in exploratory data analysis, time-series forecasting, computer vision (CNN), and sequence models (RNN/LSTM). I build clean pipelines, train robust models, and deliver clear visual storytelling for stakeholders.</p>
+          <ul class="about-list">
+            <li><strong>Location:</strong> Europe</li>
+            <li><strong>Tools:</strong> Python, Pandas, NumPy, Scikit-Learn, TensorFlow, Keras, PyTorch, OpenCV</li>
+            <li><strong>Interests:</strong> Crypto analysis, Forecasting, Recommendation systems, Production ML</li>
+          </ul>
+        </div>
+        <div class="skills">
+          <h3>Core Skills</h3>
+          <div class="skill"><label>Data Analysis</label><progress value="95" max="100"></progress></div>
+          <div class="skill"><label>Machine Learning</label><progress value="90" max="100"></progress></div>
+          <div class="skill"><label>Deep Learning</label><progress value="85" max="100"></progress></div>
+          <div class="skill"><label>Deployment / MLOps</label><progress value="70" max="100"></progress></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects container">
+      <div class="projects-header">
+        <h2>Selected Projects</h2>
+        <div class="project-controls">
+          <button id="open-gallery" class="btn outline">Open Project Gallery</button>
+          <div class="filters-inline" role="tablist" aria-label="Project filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="analysis">Data Analysis</button>
+            <button class="filter-btn" data-category="ml">Machine Learning</button>
+            <button class="filter-btn" data-category="ai">AI / Deep Learning</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="projects-container" class="projects-grid" aria-live="polite">
+        <!-- cards injected by script.js -->
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact container">
+      <h2>Contact</h2>
+      <p>I'm open to collaboration, freelance contracts, and full-time roles in Data Science / ML. You can reach me through:</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="https://github.com/spidercodie" target="_blank">
+          <img src="assets/icons/github.svg" alt="github" /> GitHub
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/" target="_blank">
+          <img src="assets/icons/linkedin.svg" alt="linkedin" /> LinkedIn
+        </a>
+        <a class="contact-card" href="mailto:youremail@example.com">
+          <img src="assets/icons/email.svg" alt="email" /> Email
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <strong>Arshia Azhdari</strong> — Data Science Portfolio</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Project Modal -->
+  <div id="project-modal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="close-modal" aria-label="Close modal" class="modal-close">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

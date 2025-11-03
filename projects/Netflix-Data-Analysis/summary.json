@@ -1,0 +1,13 @@
+{
+  "project_name": "Netflix Data Analysis",
+  "description": "Professional exploratory data analysis on Netflix movies and TV shows using Python, pandas, seaborn, and plotly.",
+  "last_updated": "2025-11-01",
+  "github_link": "https://github.com/spidercodie/Portfolio/tree/main/projects/Netflix-Data-Analysis",
+  "visuals": [
+    "type_count.png",
+    "top_genres.png",
+    "top_countries.png",
+    "yearly_trend.png",
+    "top_countries_interactive.html"
+  ]
+}
